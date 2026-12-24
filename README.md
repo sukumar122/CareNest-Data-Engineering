@@ -8,10 +8,10 @@ Each hospital maintains its own PostgreSQL database. The platform collects data 
 
 ## 2. Hospital Network
 
-| Hospital | Type |
-|---|---|
-| Hospital A | General Hospital |
-| Hospital B | Multispecialty Hospital |
+| Hospital   | Type                               |
+| ---------- | ---------------------------------- |
+| Hospital A | General Hospital                   |
+| Hospital B | Multispecialty Hospital            |
 | Hospital C | Emergency & Critical Care Hospital |
 
 ## 3. Project Goals
@@ -79,3 +79,7 @@ This project is developed by a two-member team. Both members will learn and work
 ---
 
 **CareNest – Learn Data Engineering by Building a Real-World Healthcare Data Platform.**
+
+# Project Purpose
+
+CareNest is a **hands-on learning project** focused on building a complete, end-to-end Data Engineering platform. Through this project, we will learn and implement real-world data engineering concepts step by step, using modern technologies to collect, ingest, process, transform, validate, store, and analyze data from three independent hospitals. The goal is to gain practical experience with the complete Data Engineering lifecycle, from source databases to analytics dashboards.
